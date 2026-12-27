@@ -111,7 +111,6 @@ function mediaView(project) {
 }
 
 function details(project) {
-  if (!project.features) return el('div', 'details', el('p', '', project.about));
   return el('div', 'details',
     el('h3', '', 'Stack'), el('p', 'stack', project.stack),
     el('h3', '', 'Built'), el('ul', '', ...project.features.map(f => el('li', '', f))));

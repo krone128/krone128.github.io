@@ -10,7 +10,7 @@ Put files in `media/<project-id>/` and edit its entry in `js/projects.js`:
 aspect: '16 / 9',                       // shape of the footage; shown whole in the media view
 video: 'media/frever/reel.mp4',         // poster is loaded from reel.jpg next to it
 stack: 'Unity, C#, Zenject',
-features: ['Live season events'],         // short: the parts that were built (or `about: '...'` instead)
+features: ['Live season events'],         // short: the parts that were built
 shots: ['media/frever/1.jpg'],          // an empty list shows placeholders
 shotAspect: '9 / 16',                   // optional, when screenshots differ from the reel
 ```

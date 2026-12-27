@@ -148,7 +148,12 @@ const PROJECTS = [
     link: { label: 'Trailer', url: 'https://www.youtube.com/watch?v=poxiCDFE6HA' },
     aspect: '16 / 9',
     video: 'media/tna-wrestling/reel.mp4',
-    about: 'A mobile wrestling game with big entrances and full in-ring fights, which I worked on at Kevuru Games.',
+    stack: 'Unity, NGUI, Animator',
+    features: [
+      'Shop, leaderboard and quests UI',
+      'UI layout and programming',
+      'Wrestling mocap animation setup',
+    ],
     shots: ['media/tna-wrestling/1.jpg', 'media/tna-wrestling/2.jpg', 'media/tna-wrestling/3.jpg'],
   },
 ];
