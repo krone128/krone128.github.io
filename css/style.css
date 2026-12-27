@@ -84,17 +84,10 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 3.1rem); }
 .stage:hover .controls, .stage:focus-within .controls { opacity: 1; }
 @media (hover: none) { .controls { opacity: 1; } }
 
-
 .more { padding-bottom: clamp(88px, 14vh, 168px); }
 #more { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px var(--gap); margin-top: 24px; }
 .more h3 { font-size: 1.15rem; font-weight: 500; margin-top: 12px; }
 .more article p { color: var(--soft); font-size: .95rem; line-height: 1.4; }
-
-.experience ol { list-style: none; padding: 0; margin-top: 20px; }
-.experience li { display: grid; grid-template-columns: 1fr 1fr auto; gap: 2px 24px; padding-block: 13px; border-top: 1px solid var(--line); }
-.experience strong { font-weight: 500; }
-.experience span { color: var(--soft); }
-.years { font-variant-numeric: tabular-nums; }
 
 footer { padding-block: clamp(88px, 16vh, 180px) 48px; }
 .mail { font-size: clamp(1.35rem, 4.6vw, 3.6rem); font-weight: 200; letter-spacing: -.02em; text-decoration: none; }
@@ -114,8 +107,6 @@ footer p a { padding-block: 10px; }
   .hero { flex-direction: column; padding-top: 12px; }
   .project { grid-template: 'head' 'media' 'details' / 1fr; gap: 20px; }
   #more { grid-template-columns: 1fr 1fr; }
-  .experience li { grid-template-columns: 1fr auto; }
-  .experience li .years { grid-area: 1 / 2; }
 }
 
 @media (prefers-reduced-motion: reduce) {

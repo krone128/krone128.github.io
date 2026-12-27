@@ -159,5 +159,3 @@ const lightbox = (() => {
 
 document.getElementById('work').append(...PROJECTS.map(projectItem));
 document.getElementById('more').append(...MORE.map(moreItem));
-document.getElementById('jobs').append(...JOBS.map(([company, role, years]) =>
-  el('li', '', el('strong', '', company), el('span', '', role), el('span', 'years', years))));

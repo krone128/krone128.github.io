@@ -3,7 +3,7 @@ const PROJECTS = [
   {
     id: 'vision-pro-training',
     title: 'Vision Pro maintenance training',
-    meta: 'Brightgrove, Apple Vision Pro',
+    meta: 'Apple Vision Pro',
     aspect: '16 / 9',
     video: 'media/vision-pro-training/reel.mp4',
     stack: 'Unity, C#, visionOS, XR Toolkit, CAD',
@@ -18,7 +18,7 @@ const PROJECTS = [
   {
     id: 'ipad-3d-manuals',
     title: 'Interactive 3D manuals for iPad',
-    meta: 'Brightgrove, iPad',
+    meta: 'iPad',
     aspect: '1080 / 1546',
     video: 'media/ipad-3d-manuals/reel.mp4',
     stack: 'Unity, C#, iOS, ARKit, CAD, Compute Shaders',
@@ -51,7 +51,7 @@ const PROJECTS = [
   {
     id: 'castle-battle',
     title: 'Castle Battle',
-    meta: 'Blackwood, mobile battle royale',
+    meta: 'Mobile battle royale',
     aspect: '9 / 16',
     video: 'media/castle-battle/reel.mp4',
     stack: 'Unity, C#, Zenject, Photon',
@@ -82,7 +82,7 @@ const PROJECTS = [
   {
     id: 'mcgrath',
     title: 'McGrath MAC intubation training',
-    meta: 'Lucid Reality Labs, VR, HTC Vive',
+    meta: 'VR, HTC Vive',
     link: { label: 'Full video', url: 'https://www.youtube.com/watch?v=KuuYdgw2oes' },
     aspect: '4 / 3',
     video: 'media/mcgrath/reel.mp4',
@@ -96,7 +96,7 @@ const PROJECTS = [
   {
     id: 'technodramatists',
     title: 'Technodramatists',
-    meta: 'Lucid Reality Labs, AR theater, multiplayer',
+    meta: 'AR theater, multiplayer',
     link: { label: 'Website', url: 'https://technodramatists.com/' },
     aspect: '16 / 9',
     video: 'media/technodramatists/reel.mp4',
@@ -110,7 +110,7 @@ const PROJECTS = [
   {
     id: 'nextmotion',
     title: 'NextMotion 3D',
-    meta: 'Lucid Reality Labs, iOS AR app',
+    meta: 'iOS AR app',
     link: { label: 'Website', url: 'https://www.nextmotion.net/nextmotion-3d' },
     aspect: '16 / 9',
     video: 'media/nextmotion/reel.mp4',
@@ -125,13 +125,12 @@ const PROJECTS = [
   {
     id: 'golf-gamebook',
     title: 'Golf GameBook',
-    meta: 'Team lead, iOS, Android, watchOS',
+    meta: 'iOS, Android, watchOS',
     link: { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.freedropinnovations.gamebookInter' },
     aspect: '608 / 1080',
     video: 'media/golf-gamebook/reel.mp4',
     stack: 'Unity, C#, iOS, Android, watchOS, Jenkins',
     features: [
-      'Team leadership',
       'Social feed with photo and video posts',
       'Shot history on GPS course maps',
       'Links with third-party golf apps',
@@ -144,7 +143,7 @@ const PROJECTS = [
   {
     id: 'mortal-kombat',
     title: 'Takeda in Mortal Kombat Mobile',
-    meta: 'iLogos, iOS and Android',
+    meta: 'iOS and Android',
     link: { label: 'App Store', url: 'https://apps.apple.com/app/id949701151' },
     aspect: '1820 / 886',
     video: 'media/mortal-kombat/reel.mp4',
@@ -159,7 +158,7 @@ const PROJECTS = [
   {
     id: 'tna-wrestling',
     title: 'TNA Impact Wrestling',
-    meta: 'Kevuru Games, mobile',
+    meta: 'Mobile',
     link: { label: 'Trailer', url: 'https://www.youtube.com/watch?v=poxiCDFE6HA' },
     aspect: '16 / 9',
     video: 'media/tna-wrestling/reel.mp4',
@@ -181,14 +180,4 @@ const MORE = [
   { title: 'Android face tracking', note: 'Your expressions on a character, on Android phones', video: 'media/face-tracking/reel.mp4', url: 'https://github.com/krone128/VisionSnap.FaceTrackingPub' },
   { title: 'Monster Hunters', note: 'Card battles on a real-world map' },
   { title: '5,000 networked entities', note: 'A crowded online world that stays smooth', url: 'https://github.com/krone128/PhotonTestTask' },
-];
-
-const JOBS = [
-  ['Brightgrove', 'Senior XR Developer', '2025–2026'],
-  ['Frever', 'Senior Unity Developer', '2021–2025'],
-  ['Blackwood', 'Senior Unity Developer', '2020–2021'],
-  ['Lucid Reality Labs', 'Senior Unity Developer', '2019–2020'],
-  ['Golf GameBook', 'Unity Team Lead', '2018–2019'],
-  ['iLogos', 'Unity Developer', '2015–2018'],
-  ['SketchTales', 'Unity Developer', '2014–2015'],
 ];
