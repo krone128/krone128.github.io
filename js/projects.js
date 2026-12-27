@@ -49,6 +49,21 @@ const PROJECTS = [
     shots: ['media/frever/1.jpg', 'media/frever/2.jpg', 'media/frever/3.jpg', 'media/frever/4.jpg'],
   },
   {
+    id: 'castle-battle',
+    title: 'Castle Battle',
+    meta: 'Blackwood, mobile battle royale',
+    aspect: '9 / 16',
+    video: 'media/castle-battle/reel.mp4',
+    stack: 'Unity, C#, Zenject, Photon',
+    features: [
+      'Core and meta gameplay',
+      'Hero skill mechanics',
+      'Real-time multiplayer game modes',
+      'Editor tools and cheat codes for designers and testers',
+    ],
+    shots: ['media/castle-battle/1.jpg', 'media/castle-battle/2.jpg', 'media/castle-battle/3.jpg', 'media/castle-battle/4.jpg'],
+  },
+  {
     id: 'physics-playground',
     title: 'Physics Playground',
     meta: 'Personal prototype',
@@ -164,7 +179,6 @@ const MORE = [
   { title: 'Gold Ambush', note: 'Runner with a road construction system', image: 'media/gold-ambush/still.jpg', url: 'https://youtu.be/_CIw4xngXzA' },
   { title: 'Papumba', note: '30+ levels in learning games for kids', image: 'media/papumba/still.jpg', url: 'https://www.papumba.com/' },
   { title: 'Android face tracking', note: 'Your expressions on a character, on Android phones', video: 'media/face-tracking/reel.mp4', url: 'https://github.com/krone128/VisionSnap.FaceTrackingPub' },
-  { title: 'Castle Battle', note: 'Blackwood, real-time multiplayer' },
   { title: 'Monster Hunters', note: 'Card battles on a real-world map' },
   { title: '5,000 networked entities', note: 'A crowded online world that stays smooth', url: 'https://github.com/krone128/PhotonTestTask' },
 ];
